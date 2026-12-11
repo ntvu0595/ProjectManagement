@@ -15,6 +15,8 @@ ProjectEP2P/
 │   │   ├── reporting-style.md       # Chuẩn báo cáo 2 phần: Summary Target & Detail
 │   │   └── release-gates.md         # Cổng kiểm soát DoR, DoD, UAT & Go-Live
 │   ├── skills/
+│   │   ├── sow-summary/SKILL.md     # Tóm tắt SOW gốc thành Initiation Baseline (01-initiation/)
+│   │   ├── stakeholder-raci/SKILL.md # Lập Stakeholder Register, RACI, Comm Plan & Excel 4 sheet
 │   │   ├── sow-to-wbs/SKILL.md      # Chuyển đổi SOW thành WBS danh từ chuẩn PMI
 │   │   ├── wbs-dictionary/SKILL.md  # Đặc tả WBS Dictionary & xuất Excel 2 sheet (XLOOKUP)
 │   │   ├── estimate-and-schedule/SKILL.md # Phiếu ước lượng PERT & lập Master Schedule
@@ -41,7 +43,7 @@ ProjectEP2P/
 │       └── role-pm.md               # Project Manager (khởi động, phạm vi/CR, tiến độ, Go/No-Go, đóng dự án)
 ├── _inbox/                          # Hộp thư tiếp nhận tài liệu thô chưa phân loại
 ├── 00-templates/                    # Bộ mẫu Markdown chuẩn
-├── 01-initiation/                   # Charter, SOW Baseline, Stakeholder Register
+├── 01-initiation/                   # Charter, SOW Summary, Stakeholder Register & RACI/Comm Plan (.md & .xlsx)
 ├── 02-planning/                     # WBS Baseline, WBS Dictionary, PERT/Master Schedule, Risk Register, Workshop Notes, SRS
 ├── 03-execution-sprints/            # Kế hoạch & thực thi theo từng Sprint (sprint-01/...)
 ├── 04-monitoring-control/           # Status Reports, Meeting Minutes, Change Requests
@@ -59,6 +61,6 @@ ProjectEP2P/
 ## Bắt Đầu Nhanh
 
 1. Thả tài liệu SOW / ghi chú khởi tạo vào [`_inbox/`](./_inbox/README.md).
-2. Cập nhật thông tin khởi tạo tại [`01-initiation/project-charter.md`](./01-initiation/project-charter.md) và [`01-initiation/sow-summary.md`](./01-initiation/sow-summary.md).
+2. Chạy **`sow-summary`** và **`stakeholder-raci`** để khởi tạo [`01-initiation/sow-summary.md`](./01-initiation/sow-summary.md), [`01-initiation/stakeholder-register.md`](./01-initiation/stakeholder-register.md) (`.xlsx`) và hoàn thiện [`01-initiation/project-charter.md`](./01-initiation/project-charter.md).
 3. Yêu cầu AI chạy chuỗi **`sow-to-wbs`** → **`wbs-dictionary`** → **`estimate-and-schedule`** để khóa Scope Baseline & Master Schedule tại `02-planning/` (kiểm định bằng `wbs-validator`, `wbs-dictionary-validator` & `schedule-validator`).
 4. Sử dụng các skill **`srs-drafting`**, **`sprint-planning`**, **`meeting-minutes`**, **`weekly-status-report`**, **`uat-golive-pack`** theo từng giai đoạn dự án.

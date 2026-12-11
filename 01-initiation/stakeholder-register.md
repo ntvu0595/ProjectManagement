@@ -1,9 +1,99 @@
-# Stakeholder Register — ProjectEP2P
+# Stakeholder Register, RACI & Communication Plan — ProjectEP2P (Baseline v1.1)
 
-> *Ghi nhận các bên liên quan phục vụ truyền thông, workshop, phê duyệt SRS, Change Request và ký nghiệm thu UAT/Go-Live.*
+> [!IMPORTANT]
+> - **Trạng thái Baseline:** `Stakeholder Register & RACI Baseline v1.1 — Đã duyệt bởi PM (Chuẩn /stakeholder-raci)` | **Ngày chốt:** `2026-12-11`
+> - **Tài liệu nguồn:** `_inbox/QUY_TRINH_PHOI_HOP.docx` (*Phụ lục 04 – Quy trình phối hợp*, đính kèm Hợp đồng số `UNIT/ABCD-2025XXXX`, ký ngày `…/…/2025` — đọc trực tiếp `word/document.xml` 3 bảng và ảnh Sơ đồ tổ chức `word/media/image1.png`).
+> - **Tài liệu đối chiếu tiến độ:** `02-planning/master-schedule.md` (`Master Schedule Baseline v1.0 — 2 QA / 9.5 FTE`, Start `2027-01-01`).
+> - **Nhận diện tên 2 bên:** **Bên Khách hàng** = **`ABCD`** | **Bên Triển khai** = **`UNIT`** *(lưu ý nhỏ: Mục 3 Bảng 3 dòng Daily Standup ghi `Unit` không viết hoa toàn bộ, các dòng khác ghi `UNIT` — đã chuẩn hóa thống nhất thành `UNIT`)*.
+> - **Nguyên tắc Zero Fabrication:** Toàn bộ thông tin liên hệ (Email/SĐT/Mã NV) và `Người chủ trì` chưa nêu trong tệp gốc ghi **`[TBD]`**; giữ nguyên **`TBU`** cho vị trí BA trên Sơ đồ tổ chức phía ABCD.
 
-| ID | Họ tên / Chức danh | Bộ phận / Đơn vị | Vai trò trong dự án (Sponsor / BO / PM / BA / Tech / QA / End-User) | Mức độ ảnh hưởng | Tần suất & Kênh báo cáo |
+---
+
+## Phần 1: Stakeholder Register (`25` Nhân Sự + `1` Slot Mở `TBU`)
+
+### 1.1. Bên Khách Hàng — ABCD (`13` nhân sự + `1` slot `TBU`)
+
+| STK-ID | Bên | Họ và tên | Chức vụ / Vai trò | Mã NV / Email / SĐT | Trách nhiệm chính (theo Phụ lục 04) | Power | Interest | Chiến lược tương tác | Ghi chú kiêm nhiệm |
+| :--- | :-: | :--- | :--- | :--- | :--- | :-: | :-: | :--- | :--- |
+| `STK-A01` | `ABCD` | **Võ Thị Phi Phương** | Tổng Giám Đốc *(Project Sponsor)* | `[TBD]` | Phê duyệt các Hợp đồng, phụ lục Hợp đồng và các hồ sơ pháp lý (Biên bản nghiệm thu thanh lý Hợp đồng). | `High` | `Low` | `Keep Satisfied` | Không |
+| `STK-A02` | `ABCD` | **Phan Hồng Ngọc** | Giám Đốc Hành Chính - Pháp Chế - Cung Ứng *(Đồng GĐDA / PSC)* | `[TBD]` | Ký phê duyệt các kế hoạch, CR; điều phối nhân sự tham gia vận hành; nghiệm thu hệ thống (giai đoạn & tổng thể); phê duyệt vấn đề ngoài thẩm quyền PM. | `High` | `High` | `Manage Closely` | **Kiêm nhiệm:** Đồng Giám đốc Dự án (PSC) & Giám đốc Khối chuyên môn |
+| `STK-A03` | `ABCD` | **Lê Quang Huy** | Giám Đốc CNTT & Thương Mại Điện Tử *(Đồng GĐDA / PSC)* | `[TBD]` | Ký phê duyệt các kế hoạch, CR; điều phối nhân sự tham gia vận hành; nghiệm thu hệ thống (giai đoạn & tổng thể — theo Kế hoạch chi tiết dự án); phê duyệt vấn đề ngoài thẩm quyền PM. | `High` | `High` | `Manage Closely` | **Kiêm nhiệm:** Đồng Giám đốc Dự án (PSC) & Giám đốc Khối CNTT-TMĐT |
+| `STK-A04` | `ABCD` | **Võ Ngọc Trí** | Trưởng phòng Quản lý Danh mục và Dự án CNTT *(IT Lead)* | `[TBD]` | Điều phối nhân sự phòng ban; giải quyết vấn đề vượt thẩm quyền PM; cung cấp đầy đủ yêu cầu hệ thống cho UNIT; xác nhận tài liệu yêu cầu, xác nhận thiết kế hệ thống, xác nhận UAT; nghiệm thu hệ thống. | `High` | `High` | `Manage Closely` | Không |
+| `STK-A05` | `ABCD` | **Nguyễn Từ Ngọc Bích** | Quản lý dự án/BA *(PM ABCD)* | `[TBD]` | Theo dõi và báo cáo tiến độ; điều phối nhân sự vận hành phần mềm; phối hợp xử lý vấn đề phát sinh; quản lý công việc, kế hoạch, rủi ro; nghiệm thu hệ thống (giai đoạn & tổng thể). | `High` | `High` | `Manage Closely` | **Kiêm nhiệm (Cần chốt):** Bảng 1 ghi `Quản lý dự án/BA`, Sơ đồ tổ chức tách vị trí BA riêng là `TBU` |
+| `STK-A06` | `ABCD` | **Nguyễn Thị Nghĩa** | Trưởng Phòng Tài Chính Thương Mại *(Business Owner)* | `[TBD]` | Điều phối nhân sự phòng ban tham gia lấy yêu cầu, kiểm thử, vận hành; cung cấp đầy đủ yêu cầu; xác nhận tài liệu yêu cầu, xác nhận UAT, nghiệm thu hệ thống; đào tạo nhân viên sử dụng phần mềm. | `High` | `High` | `Manage Closely` | Không |
+| `STK-A07` | `ABCD` | **Trần Ngọc Tiến** | Trưởng Phòng Cung Ứng *(Business Owner)* | `[TBD]` | Điều phối nhân sự phòng ban tham gia lấy yêu cầu, kiểm thử, vận hành; cung cấp đầy đủ yêu cầu; xác nhận tài liệu yêu cầu, xác nhận UAT, nghiệm thu hệ thống; đào tạo nhân viên sử dụng phần mềm. | `High` | `High` | `Manage Closely` | Không |
+| `STK-A08` | `ABCD` | **Nguyễn Thị Trúc Phượng** | Trưởng Phòng Hành Chính *(Business Owner)* | `[TBD]` | Điều phối nhân sự phòng ban tham gia lấy yêu cầu, kiểm thử, vận hành; cung cấp đầy đủ yêu cầu; xác nhận tài liệu yêu cầu, xác nhận UAT, nghiệm thu hệ thống; đào tạo nhân viên sử dụng phần mềm. | `Medium` | `High` | `Manage Closely` | Không |
+| `STK-A09` | `ABCD` | **Quách Tú Anh** | Trưởng Phòng Pháp Chế *(Business Owner)* | `[TBD]` | Điều phối nhân sự phòng ban tham gia lấy yêu cầu, kiểm thử, vận hành; cung cấp đầy đủ yêu cầu; xác nhận tài liệu yêu cầu, xác nhận UAT, nghiệm thu hệ thống; đào tạo nhân viên sử dụng phần mềm. | `Medium` | `High` | `Manage Closely` | Không |
+| `STK-A10` | `ABCD` | **Lê Hương Dương Chi** | Trưởng Phòng Dự Án *(Business Owner)* | `[TBD]` | Điều phối nhân sự phòng ban tham gia lấy yêu cầu, kiểm thử, vận hành; cung cấp đầy đủ yêu cầu; xác nhận tài liệu yêu cầu, xác nhận UAT, nghiệm thu hệ thống; đào tạo nhân viên sử dụng phần mềm. | `Medium` | `High` | `Manage Closely` | Không |
+| `STK-A11` | `ABCD` | **Nguyễn Thanh Hoàng** | Giám Sát Vận Hành Đào Tạo *(Training Lead)* | `[TBD]` | Điều phối nhân sự phòng ban tham gia lấy yêu cầu, kiểm thử, vận hành; cung cấp đầy đủ yêu cầu; xác nhận tài liệu yêu cầu, xác nhận UAT, nghiệm thu hệ thống; đào tạo nhân viên sử dụng phần mềm. | `Medium` | `High` | `Keep Informed` | Không |
+| `STK-A12` | `ABCD` | **Trương Phan Quốc Thịnh** | Trợ Lý Giám Đốc Thương Mại *(Business Rep)* | `[TBD]` | Điều phối nhân sự phòng ban tham gia lấy yêu cầu, kiểm thử, vận hành; cung cấp đầy đủ yêu cầu; xác nhận tài liệu yêu cầu, xác nhận UAT, nghiệm thu hệ thống; đào tạo nhân viên sử dụng phần mềm. | `Medium` | `High` | `Keep Informed` | Không |
+| `STK-A13` | `ABCD` | **Nguyễn Thị Xuân Hồng** | Trưởng Phòng Tài Chính Cấp Cao *(Business Owner — Finance)* | `[TBD]` | Điều phối nhân sự phòng ban tham gia lấy yêu cầu, kiểm thử, vận hành; cung cấp đầy đủ yêu cầu; xác nhận tài liệu yêu cầu, xác nhận UAT, nghiệm thu hệ thống; đào tạo nhân viên sử dụng phần mềm. | `High` | `High` | `Manage Closely` | Không |
+| `STK-A14` | `ABCD` | **`TBU`** *(Slot mở trên Sơ đồ tổ chức)* | Phân tích quy trình/nghiệp vụ *(BA phía ABCD)* | `[TBD]` | Phối hợp nhóm Quản lý Dự án ABCD phân tích quy trình/nghiệp vụ nội bộ *(theo ảnh `image1.png`)*. | `Medium` | `High` | `Keep Informed` | **Chưa bổ nhiệm (`TBU`):** Cần chốt riêng hay giao `STK-A05` kiêm nhiệm |
+
+### 1.2. Bên Triển Khai — UNIT (`12` nhân sự)
+
+| STK-ID | Bên | Họ và tên | Chức vụ / Vai trò | Mã NV / Email / SĐT | Trách nhiệm chính (theo Phụ lục 04) | Power | Interest | Chiến lược tương tác | Ghi chú kiêm nhiệm |
+| :--- | :-: | :--- | :--- | :--- | :--- | :-: | :-: | :--- | :--- |
+| `STK-U01` | `UNIT` | **Lê Hoàng Sơn** | Tổng giám đốc *(Executive Sponsor)* | Mã NV: `sonlh` \| Email/SĐT: `[TBD]` | Phê duyệt các Hợp đồng, phụ lục Hợp đồng và các hồ sơ pháp lý. | `High` | `Low` | `Keep Satisfied` | Không |
+| `STK-U02` | `UNIT` | **Phạm Văn Dinh** | Giám đốc dự án *(Project Director / PSC)* | Mã NV: `dinhpv` \| Email/SĐT: `[TBD]` | Quản lý, phân bổ nguồn lực và giải quyết vấn đề vượt thẩm quyền PM; xem xét, phê duyệt thay đổi lớn về phạm vi, chi phí, tiến độ; hỗ trợ, cố vấn PM & trưởng nhóm; nghiệm thu hệ thống (giai đoạn & tổng thể). | `High` | `High` | `Manage Closely` | Không |
+| `STK-U03` | `UNIT` | **Nguyễn Duy Hà** | Quản lý dự án *(Project Manager — UNIT)* | Mã NV: `hand` \| Email/SĐT: `[TBD]` | Theo dõi & báo cáo tiến độ; điều phối nhân sự đội triển khai tham gia lấy yêu cầu, triển khai, kiểm thử, hỗ trợ vận hành; phối hợp xử lý vấn đề phát sinh; quản lý công việc, kế hoạch, rủi ro, chất lượng; nghiệm thu hệ thống (giai đoạn & tổng thể). | `High` | `High` | `Manage Closely` | Không |
+| `STK-U04` | `UNIT` | **Hoàng Thị Hằng** | Chuyên viên phân tích nghiệp vụ *(BA — `1 FTE`)* | Mã NV: `hanght` \| Email/SĐT: `[TBD]` | Cầu nối giữa khách hàng, người dùng và đội phát triển; thu thập, phân tích, xác định yêu cầu; chuyển đổi thành đặc tả chức năng; làm việc với khách hàng xác nhận yêu cầu; hỗ trợ UAT; đảm bảo kiểm soát chặt phạm vi (scope). | `Medium` | `High` | `Manage Closely` | Không *(Nút thắt #1 trong Master Schedule: `142.29` ngày LV tải)* |
+| `STK-U05` | `UNIT` | **Hứa Thành Hưng** | Kiến trúc sư hệ thống/DevOps *(SA / DevOps)* | Mã NV: `hunght` \| Email/SĐT: `[TBD]` | Thiết kế kiến trúc tổng thể hệ thống; đưa ra giải pháp kỹ thuật phù hợp yêu cầu; hỗ trợ đội phát triển giải quyết các vấn đề kỹ thuật phức tạp. | `High` | `High` | `Manage Closely` | **Kiêm nhiệm (Trọng yếu):** SA + DevOps — cần tách tỷ lệ `0.5 FTE DevOps` cho `22.5` ngày đầu Đường găng |
+| `STK-U06` | `UNIT` | **Nguyễn Hồng Phong** | Trưởng nhóm Frontend/UI-UX *(FE Lead / UI-UX)* | Mã NV: `phongnh` \| Email/SĐT: `[TBD]` | Quản lý và định hướng phát triển giao diện người dùng; đảm bảo UI/UX đúng yêu cầu và nhất quán; review code, hướng dẫn kỹ thuật nhóm Frontend; phối hợp BA & BE tích hợp hệ thống. | `Medium` | `High` | `Keep Informed` | **Kiêm nhiệm (Trọng yếu):** FE Lead + UI/UX — cần tách tỷ lệ FTE khi đối chiếu với `1 UI/UX + 2 FE` trong Master Schedule |
+| `STK-U07` | `UNIT` | **Trần Phước Hậu** | Lập trình viên Back-End *(BE #1)* | Mã NV: `hautp` \| Email/SĐT: `[TBD]` | Phát triển API, dịch vụ và logic nghiệp vụ; tích hợp CSDL và bên thứ ba; fix lỗi phần mềm; phối hợp FE & Tester đảm bảo chất lượng. | `Low` | `High` | `Keep Informed` | Không *(Nhóm `2 BE` là nút thắt #2: `138.18` ngày LV tải)* |
+| `STK-U08` | `UNIT` | **Đàm Trọng Nhân** | Lập trình viên Back-End *(BE #2)* | Mã NV: `nhandt` \| Email/SĐT: `[TBD]` | Phát triển API, dịch vụ và logic nghiệp vụ; tích hợp CSDL và bên thứ ba; fix lỗi phần mềm; phối hợp FE & Tester đảm bảo chất lượng. | `Low` | `High` | `Keep Informed` | Không *(Nhóm `2 BE` là nút thắt #2: `138.18` ngày LV tải)* |
+| `STK-U09` | `UNIT` | **Trần Văn Thành** | Lập trình viên Front-End *(FE)* | Mã NV: `thanhtv` \| Email/SĐT: `[TBD]` | Phát triển giao diện người dùng theo thiết kế và yêu cầu nghiệp vụ; tích hợp API/Back-End; đảm bảo tối ưu, thân thiện, tương thích trình duyệt/thiết bị; phối hợp BE & Tester khắc phục lỗi. | `Low` | `High` | `Keep Informed` | Không |
+| `STK-U10` | `UNIT` | **Từ Ngọc Diệp** | Chuyên viên kiểm thử phần mềm *(QA #1)* | Mã NV: `dieptn` \| Email/SĐT: `[TBD]` | Xây dựng kịch bản & trường hợp kiểm thử theo yêu cầu; kiểm thử chức năng, giao diện; ghi nhận, báo cáo lỗi & theo dõi khắc phục; phối hợp đội phát triển đảm bảo chất lượng. | `Low` | `High` | `Keep Informed` | Không *(Khớp định biên `2 QA` chốt tại Master Schedule v1.0)* |
+| `STK-U11` | `UNIT` | **Phan Thị Thu Uyên** | Chuyên viên kiểm thử phần mềm *(QA #2)* | Mã NV: `uyenptt` \| Email/SĐT: `[TBD]` | Xây dựng kịch bản & trường hợp kiểm thử theo yêu cầu; kiểm thử chức năng, giao diện; ghi nhận, báo cáo lỗi & theo dõi khắc phục; phối hợp đội phát triển đảm bảo chất lượng. | `Low` | `High` | `Keep Informed` | Không *(Khớp định biên `2 QA` chốt tại Master Schedule v1.0)* |
+| `STK-U12` | `UNIT` | **Phạm Thanh Thúy** | Chuyên viên đảm bảo chất lượng quy trình *(PQA — CMMI)* | Mã NV: `thuypt` \| Email/SĐT: `[TBD]` | Theo dõi, giám sát tuân thủ quy trình dự án theo chuẩn công ty/CMMI; đánh giá chất lượng sản phẩm trung gian và kết quả cuối cùng; tư vấn, cảnh báo rủi ro quy trình cho nhóm dự án và quản lý. | `Medium` | `High` | `Keep Informed` | Không *(Độc lập kiểm soát quy trình CMMI)* |
+
+---
+
+## Phần 2: Ma Trận RACI Theo Các Cổng Duyệt Chính (Chuẩn Đơn Ký Tự `R / A / C / I`)
+
+> **Quy ước:** Mỗi ô vai trò chỉ ghi đúng 1 ký tự (`R`, `A`, `C`, `I`) để cột `Số chữ A` trên Sheet `2_RACI_Matrix` kiểm tra chính xác bằng công thức Excel `=COUNTIF(C3:I3,"A")`. Chi tiết đồng phê duyệt được ghi rõ ở cột cuối.
+
+| Mã Cổng | Cổng duyệt / Hoạt động quản trị chính & Mốc đối chiếu (`master-schedule.md`) | TGĐ 2 bên (`A01, U01`) | Đồng GĐDA ABCD & GĐDA UNIT (`A02, A03, U02`) | TP CNTT ABCD (`A04`) | Các TP Nghiệp vụ ABCD (`A06–A13`) | PM 2 bên (`A05, U03`) | Đội triển khai UNIT (`U04–U11`) | PQA UNIT (`U12`) | Số chữ `A` | Ghi chú thẩm quyền & Đồng phê duyệt (Phụ lục 04) |
+| :-: | :--- | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :--- |
+| `G-01` | Hợp đồng, Phụ lục HĐ & Biên bản Thanh lý HĐ *(Khởi tạo & `M7`: `2027-11-26`)* | **`A`** | `C` | `I` | `I` | `R` | `I` | `I` | `1` | Đồng phê duyệt bởi TGĐ 2 bên (`STK-A01`, `STK-U01`). |
+| `G-02` | Kế hoạch chi tiết dự án, Scope & Schedule Baseline (`M0`: `2027-01-04` → `2027-03-04`) | `I` | **`A`** | `C` | `C` | `R` | `C` | `C` | `1` | Đồng phê duyệt bởi Đồng GĐDA ABCD (`A02, A03`) & GĐDA UNIT (`U02`). |
+| `G-03` | Yêu cầu Thay đổi Phạm vi / Tiến độ / Chi phí (CR / CCB — xuyên suốt `M0`–`M7`) | `I` | **`A`** | `C` | `C` | `R` | `C` | `I` | `1` | PSC (`A02, A03, U02`) phê duyệt CR; chuyển TGĐ 2 bên nếu phát sinh phụ lục HĐ. |
+| `G-04` | Tài liệu Yêu cầu Nghiệp vụ & Đặc tả SRS (`M1`–`M4`: `2027-01-25` → `2027-09-17`) | `I` | `I` | **`A`** | **`A`** | `C` | `R` | `C` | `2` | Đồng xác nhận giữa TP CNTT (`A04`) & các TP Nghiệp vụ ABCD (`A06–A13`); BA UNIT (`U04`) soạn chính. |
+| `G-05` | Tài liệu Thiết kế Hệ thống, Kiến trúc & 10 `[Tech Spike]` (`M0`–`M4`) | `I` | `I` | **`A`** | `I` | `C` | `R` | `C` | `1` | TP CNTT ABCD (`A04`) xác nhận tài liệu thiết kế; SA/DevOps (`U05`) & FE/UI Lead (`U06`) thực hiện chính. |
+| `G-06` | Phát triển, Tích hợp, Migration & Kiểm thử SIT (`M1`–`M4`: `2027-01-25` → `2027-09-17`) | `I` | `I` | `C` | `C` | **`A`** | `R` | `C` | `1` | PM UNIT (`U03`) chịu trách nhiệm điều hành & bàn giao SIT; BE/FE/QA (`U06–U11`) thực hiện chính. |
+| `G-07` | Gate 3 — Kiểm thử Nghiệm thu UAT & Ký UAT Sign-off (`M5`: `2027-09-17` → `2027-10-29`) | `I` | `I` | **`A`** | **`A`** | `R` | `R` | `C` | `2` | Đồng xác nhận UAT bởi TP CNTT (`A04`) & các TP Nghiệp vụ ABCD (`A06–A13`); PM 2 bên & BA/BE/QA hỗ trợ/fix/retest. |
+| `G-08` | Gate 4 — GO/NO-GO, Cutover Production & Đào tạo người dùng (`M6`: `2027-11-08` \| `+30%`: `2028-02-11`) | `I` | **`A`** | `C` | `R` | `R` | `R` | `C` | `1` | Đồng GĐDA ABCD & GĐDA UNIT duyệt GO/NO-GO; TP Nghiệp vụ ABCD đào tạo nhân viên (`ACT-163`), PM/DevOps chạy Cutover (`ACT-162`). |
+| `G-09` | Hypercare & Nghiệm thu Hệ thống Giai đoạn / Tổng thể (`M7`: `2027-11-26` \| `+30%`: `2028-03-08`) | `I` | **`A`** | `C` | `C` | `R` | `R` | `C` | `1` | Đồng GĐDA ABCD & GĐDA UNIT ký nghiệm thu tổng thể (sau đó trình `G-01` để TGĐ 2 bên thanh lý HĐ). |
+| `G-10` | Kiểm soát tuân thủ quy trình CMMI & Đánh giá chất lượng sản phẩm (Xuyên suốt `M0`–`M7`) | `I` | `I` | `I` | `I` | **`A`** | `C` | `R` | `1` | PQA UNIT (`U12` Phạm Thanh Thúy) giám sát/đánh giá độc lập và cảnh báo rủi ro quy trình cho PM/GĐDA UNIT. |
+
+---
+
+## Phần 3: Communication Plan & Quy Trình Thay Đổi (Nguyên Văn Mục 3 — Phụ Lục 04)
+
+| Cuộc họp / Hoạt động | Thành phần tham dự | Kênh | Mục tiêu (Nguyên văn Phụ lục 04) | Tần suất / Thời gian | Người chủ trì |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| `STK-01` | `[TBD]` | `[TBD]` | `Project Sponsor` | `High` | `[Weekly Summary Target]` |
-| `STK-02` | `[TBD]` | `[TBD]` | `Project Manager` | `High` | `[Daily / Weekly]` |
-| `STK-03` | `[TBD]` | `[TBD]` | `Business Owner` | `High` | `[Weekly / UAT Sign-off]` |
+| **Daily Standup** | - PMs (ABCD & UNIT)<br>- Đội triển khai phía UNIT | Microsoft Teams / Face to Face | - Cập nhật trạng thái công việc<br>- Trao đổi các vấn đề trong quá trình thực hiện<br>- Trao đổi kế hoạch ngày kế tiếp | - Hàng ngày<br>- Thời gian: **9:00** | `[TBD — Đề xuất: PM UNIT (STK-U03)]` |
+| **Weekly Report** | - PMs (ABCD & UNIT)<br>- Đội triển khai (ABCD & UNIT) | Microsoft Teams / Face to Face và Email | - Cập nhật tiến độ dự án tổng thể (Schedule, Issue, Risk)<br>- Trao đổi tìm giải pháp cho các issue trong quá trình thực hiện<br>- Thống nhất các vấn đề cần tập trung trong tuần kế tiếp | - Hàng tuần<br>- Email Report: **Gửi trước 12:00 thứ Năm**<br>- Meeting: **Thứ Năm, 15:00 – 16:00** | `[TBD — Đề xuất: PM 2 bên (STK-A05 & STK-U03)]` |
+| **Monthly Report** | - Project Steering Committee (PSC)<br>- PMs (ABCD & UNIT)<br>- Đội triển khai (ABCD & UNIT) | Microsoft Teams / Face to Face và Email | - Cập nhật dự án với PSC:<br>  + Tổng thể dự án<br>  + Các Key issue và hướng xử lý<br>  + Các cải tiến (Improvement)<br>  + Các thay đổi (Change Request) | - Hàng tháng<br>- Email Report: **Gửi trước 12:00 thứ Năm**<br>- Meeting: **Thứ Năm, 16:00 – 17:00** | `[TBD — Đề xuất: PSC / GĐDA 2 bên]` |
+| **Change Control Board (CCB) Meeting** | - PMs (ABCD & UNIT)<br>- Đội triển khai (ABCD & UNIT) | Microsoft Teams / Face to Face | - Trao đổi về yêu cầu thay đổi và giải pháp<br>- Đánh giá sự thay đổi và giải pháp<br>- Get approval từ PSC | **Theo yêu cầu** | `[TBD — Đề xuất: PM 2 bên trình PSC duyệt]` |
+
+> *Ghi chú nguyên văn Phụ lục 04:* **“Có thể cập nhật tùy theo tình hình dự án được Các Bên đồng ý.”**  
+> **Quy trình CCB chuẩn hóa trong Workspace:** Ghi nhận CR vào `04-monitoring-control/change-requests/` (dùng `00-templates/tpl-change-request.md`) → Đánh giá tác động `WBS/PERT/CPM` trong CCB Meeting → Trình PSC (`STK-A02`, `STK-A03`, `STK-U02`) ký duyệt (trình TGĐ 2 bên nếu đổi giá trị HĐ) → Cập nhật Baseline và báo cáo tại Monthly Report.
+
+---
+
+## Phần 4: Kickoff Open Items & Lưu Ý Nguồn Lực Kiêm Nhiệm
+
+| Mã mục | Hạng mục cần chốt tại Kickoff | Chi tiết thiếu / Lưu ý nguồn lực kiêm nhiệm | Bên phụ trách | Hạn chốt | Trạng thái |
+| :-: | :--- | :--- | :--- | :--- | :-: |
+| `KO-01` | Bổ sung thông tin liên hệ phía ABCD (`13` nhân sự) | Toàn bộ cột `Mã nhân viên/Email/SDT` của 13 nhân sự ABCD trong Bảng 1 Phụ lục 04 đang trống (`[TBD]`). Cần hoàn thiện để lập nhóm MS Teams và luồng gửi báo cáo. | `PM ABCD (STK-A05)` | `[TBD — Tại Kickoff]` | `Open` |
+| `KO-02` | Bổ sung Email & SĐT phía UNIT (`12` nhân sự) | Bảng 2 Phụ lục 04 mới có Mã NV (`sonlh`, `dinhpv`, `hand`, `hanght`, `hunght`, `phongnh`, `hautp`, `nhandt`, `thanhtv`, `dieptn`, `uyenptt`, `thuypt`), chưa có Email & SĐT (`[TBD]`). | `PM UNIT (STK-U03)` | `[TBD — Tại Kickoff]` | `Open` |
+| `KO-03` | Chốt vị trí `TBU` (BA phía ABCD) & kiêm nhiệm `STK-A05` | Sơ đồ tổ chức (`image1.png`) tách vị trí `Phân tích quy trình/nghiệp vụ` là **`TBU`**, trong khi Bảng 1 ghi Bà **Nguyễn Từ Ngọc Bích** (`STK-A05`) kiêm `Quản lý dự án/BA`. Cần chốt bổ nhiệm BA riêng hay xác định tỷ lệ phân bổ công suất kiêm nhiệm. | `Đồng GĐDA ABCD (STK-A02, A03)` | `[TBD — Tại Kickoff]` | `Open` |
+| `KO-04` | **[Kiêm nhiệm trọng yếu]** Chốt đầu mối & tỷ lệ FTE **DevOps** phía UNIT (`STK-U05`) | Ông **Hứa Thành Hưng** (`hunght`) mang chức danh `Kiến trúc sư hệ thống/DevOps` nhưng mô tả trách nhiệm chỉ ghi kiến trúc/giải pháp kỹ thuật (chưa nêu hạ tầng DEV/SIT/UAT/Prod, CI/CD, Backup/DR). Trong `master-schedule.md`, **`0.5 FTE DevOps`** nằm trực tiếp trên `22.5` ngày LV đầu Đường găng (`ACT-001`→`002`→`006`). Cần chốt tỷ lệ SA vs DevOps hoặc bổ sung người hỗ trợ. | `GĐDA UNIT (STK-U02) & PM UNIT (STK-U03)` | `[TBD — Trước 2027-01-04]` | `Open` |
+| `KO-05` | **[Kiêm nhiệm trọng yếu]** Tách công suất **FE Lead / UI-UX** (`STK-U06`) & đối chiếu định biên Master Schedule | Ông **Nguyễn Hồng Phong** (`phongnh`) kiêm `Trưởng nhóm Frontend/UI-UX` cùng 1 FE (`STK-U09` Trần Văn Thành) = **2 nhân sự**, trong khi `master-schedule.md` đang giả định **`1 UI/UX + 2 FE` (`3 FTE`)**. Cần chốt tỷ lệ FTE tách bạch UI/UX vs FE để cập nhật lịch nếu cần *(nhóm `2 BE` và `2 QA` đã khớp 100%)*. | `GĐDA UNIT (STK-U02) & PM UNIT (STK-U03)` | `[TBD — Tại Kickoff]` | `Open` |
+| `KO-06` | Chốt đầu mối đại diện **Phòng Nhân sự (HR)** phía ABCD | `P. Nhân sự` có mặt trên Sơ đồ tổ chức (`image1.png`) và SOW có tích hợp hệ thống Nhân sự (`EP008 Row 71` / `WBS-4.2.2`), nhưng Bảng 1 chưa có Trưởng phòng Nhân sự đại diện. | `Đồng GĐDA ABCD (STK-A02, A03)` | `[TBD — Tại Kickoff]` | `Open` |
+| `KO-07` | Chốt Người chủ trì (Host) cho 4 cuộc họp định kỳ & thông tin Hợp đồng | Phụ lục 04 chưa nêu rõ người chủ trì 4 cuộc họp (`[TBD]`) và số Hợp đồng đang là placeholder `UNIT/ABCD-2025XXXX, ký ngày …/…/2025`. | `PM 2 bên (STK-A05, U03)` | `[TBD — Tại Kickoff]` | `Open` |
+
+---
+
+> **Tài liệu đồng bộ liên quan:** `01-initiation/stakeholder-register.xlsx` (4 sheet: `1_Stakeholder_Register`, `2_RACI_Matrix`, `3_Communication_Plan`, `4_Kickoff_Open_Items`), `01-initiation/sow-summary.md`, `02-planning/master-schedule.md` (`Baseline v1.0 — 2 QA / 9.5 FTE`) và `04-monitoring-control/change-requests/`.
