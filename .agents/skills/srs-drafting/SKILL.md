@@ -12,14 +12,14 @@ Soạn thảo hoặc cập nhật tài liệu Đặc tả Yêu cầu Hệ thốn
 
 ## Đầu Vào Cần Đọc
 1. `02-planning/wbs-baseline.md` (nguồn chuẩn `WBS-ID`) và `02-planning/wbs-dictionary.md` (nếu có).
-2. Các ghi chú tại `02-planning/workshop-notes/` hoặc `_inbox/`.
+2. Các biên bản/ghi chú kết quả đã chốt sau họp tại `02-planning/workshop-notes/` (`YYYY-MM-DD-workshop-*.md`) hoặc `_inbox/` *(không lấy câu hỏi mở trong tệp chuẩn bị `WS-XX-*-prep.md` làm yêu cầu đã duyệt)*.
 3. Mẫu chuẩn tại `00-templates/tpl-srs.md`.
 
 ## Quy Trình Thực Hiện
 
 1. **Ánh Xạ Nghiệp Vụ Về `WBS-ID`:**
    - Đọc workshop notes và gom yêu cầu theo từng `WBS-ID` trong `wbs-baseline.md`.
-   - Nếu phát hiện yêu cầu từ workshop **không nằm trong WBS Baseline**: tách riêng vào mục **Out-of-Scope / Change Request Candidates** (`[PENDING-CR]`), không tự ý hợp thức hóa vào Baseline.
+   - Nếu phát hiện yêu cầu từ workshop **không nằm trong WBS Baseline**: tách riêng vào mục **Out-of-Scope / Change Request Candidates** (`[PENDING-CR]`) và đề xuất chạy skill `change-request`, không tự ý hợp thức hóa vào Baseline.
 
 2. **Chuẩn Hóa Mã Yêu Cầu & Đặc Tả:**
    - Đặt mã yêu cầu duy nhất: `REQ-<WBS>-01` (ví dụ: `REQ-2.1-01`) hoặc `FR-XX` / `NFR-XX` kèm cột **`WBS-ID`**.

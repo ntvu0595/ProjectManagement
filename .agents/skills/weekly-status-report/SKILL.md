@@ -4,7 +4,8 @@ description: >-
   Use this skill when compiling weekly or periodic project status reports from
   sprint backlogs, WBS baseline, risks, meeting minutes, and change requests,
   formatted strictly in Summary Target & Detail structure.
-  Do not use for single meeting notes or transcripts (use meeting-minutes).
+  Do not use for single meeting notes or transcripts (use meeting-minutes),
+  risk register updates (use risk-tracker), or final closure reports (use project-closure).
 ---
 
 # Skill: Weekly Status Report (Summary Target & Detail)
@@ -35,6 +36,9 @@ Tổng hợp báo cáo tình hình dự án định kỳ tại `04-monitoring-co
    - Bảng Change Request (Open / Approved / Rejected).
    - Bảng Risk & Issue cập nhật.
    - Danh sách Action Items quá hạn hoặc cần theo dõi sát.
+
+4. **Duyệt Artifact & Lưu Tệp:**
+   - Hiển thị Artifact bản nháp để PM duyệt trước khi lưu chính thức vào `04-monitoring-control/status-reports/YYYY-WXX-status-report.md`.
 
 ## Tiêu Chuẩn Kiểm Tra Đầu Ra (Checklist)
 - [ ] Có đủ 2 phần tách biệt: **1. Summary Target** và **2. Detail**.

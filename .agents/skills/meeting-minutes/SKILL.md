@@ -3,7 +3,9 @@ name: meeting-minutes
 description: >-
   Use this skill when converting raw meeting notes or transcripts into structured
   Minutes of Meeting (MoM) with decisions, WBS-linked action items, risks, and scope alerts.
-  Do not use for periodic project status reports (use weekly-status-report) or building Stakeholder/RACI registers (use stakeholder-raci).
+  Do not use for periodic project status reports (use weekly-status-report),
+  building Stakeholder/RACI registers (use stakeholder-raci), or pre-workshop
+  agendas (use workshop-prep).
 ---
 
 # Skill: Meeting Minutes (MoM)
@@ -29,8 +31,11 @@ Chuẩn hóa ghi chú cuộc họp hoặc transcript thô thành Biên bản cu�
    - Mỗi Action Item phải ghi: `ID`, `WBS-ID`, `Nội dung hành động (bắt đầu bằng động từ)`, `Owner` (`[TBD]` nếu họp chưa chốt người), `Due Date` (`[TBD]` nếu chưa chốt ngày), `Status`.
 
 4. **Phát Hiện Rủi Ro & Cảnh Báo Phạm Vi (Scope / Risk Signals):**
-   - Nếu trong cuộc họp có yêu cầu mới chưa thuộc WBS Baseline: gắn cờ `[OUT-OF-SCOPE CANDIDATE]` và đề xuất tạo Change Request tại `04-monitoring-control/change-requests/`.
-   - Nếu có blocker/rủi ro mới: đề xuất cập nhật vào `02-planning/risk-register.md`.
+   - Nếu trong cuộc họp có yêu cầu mới chưa thuộc WBS Baseline: gắn cờ `[OUT-OF-SCOPE CANDIDATE]` và đề xuất chạy skill `change-request` để lập phiếu tại `04-monitoring-control/change-requests/`.
+   - Nếu có blocker/rủi ro mới: đề xuất chạy skill `risk-tracker` để cập nhật (append, không ghi đè) vào `02-planning/risk-register.md`.
+
+5. **Duyệt Artifact & Lưu Tệp:**
+   - Hiển thị Artifact bản nháp để PM duyệt trước khi lưu chính thức vào `04-monitoring-control/meeting-minutes/YYYY-MM-DD-<chu-de>.md`.
 
 ## Tiêu Chuẩn Kiểm Tra Đầu Ra (Checklist)
 - [ ] Mọi Action Item đều bắt đầu bằng động từ và gắn `WBS-ID` (hoặc `[GENERAL]`/`[PENDING-CR]`).

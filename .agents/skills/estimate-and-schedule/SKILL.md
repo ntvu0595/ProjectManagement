@@ -50,7 +50,7 @@ Chuyển hóa `02-planning/wbs-dictionary.md` thành **Phiếu ước lượng P
    - Nếu vượt mốc SOW, đề xuất rõ 2–3 phương án nén tiến độ (**Fast Tracking**, **Crashing**, hoặc **Chia pha bàn giao**) kèm đánh đổi rủi ro/chi phí.
 3. **Duyệt Artifact & Xuất Tệp:**
    - Hiển thị Artifact để PM duyệt trước.
-   - Sau khi PM duyệt, lưu `02-planning/master-schedule.md`, xuất `02-planning/master-schedule.xlsx` và chỉ bổ sung (append, không ghi đè) các rủi ro/phụ thuộc ngoài mới phát hiện vào `02-planning/risk-register.md`.
+   - Sau khi PM duyệt, lưu `02-planning/master-schedule.md`, xuất `02-planning/master-schedule.xlsx` và chỉ đề xuất/bổ sung (append, không ghi đè) các rủi ro/phụ thuộc ngoài mới phát hiện vào `02-planning/risk-register.md` theo đúng quy chuẩn mã của skill `risk-tracker`.
 
 ## Tiêu Chuẩn Kiểm Tra Đầu Ra (Checklist)
 - [ ] 100% Work Package trong `wbs-dictionary.md` đều có ít nhất 1 Activity tương ứng, giữ đúng mã `WBS-X.Y.Z`.

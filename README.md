@@ -20,11 +20,15 @@ ProjectEP2P/
 │   │   ├── sow-to-wbs/SKILL.md      # Chuyển đổi SOW thành WBS danh từ chuẩn PMI
 │   │   ├── wbs-dictionary/SKILL.md  # Đặc tả WBS Dictionary & xuất Excel 2 sheet (XLOOKUP)
 │   │   ├── estimate-and-schedule/SKILL.md # Phiếu ước lượng PERT & lập Master Schedule
+│   │   ├── workshop-prep/SKILL.md   # Chuẩn bị Agenda, câu hỏi khám phá & Exit Criteria Workshop
 │   │   ├── srs-drafting/SKILL.md    # Soạn thảo SRS gắn mã truy vết WBS
+│   │   ├── risk-tracker/SKILL.md    # Khởi tạo, chấm điểm P×I & cập nhật Risk/RAID Register
 │   │   ├── sprint-planning/SKILL.md # Lập Sprint Backlog với Task động từ gắn WBS-ID
 │   │   ├── meeting-minutes/SKILL.md # Chuẩn hóa biên bản họp (Decisions, Actions, Risks)
+│   │   ├── change-request/SKILL.md  # Đánh giá tác động 4 chiều & lập phiếu CR trình CCB/PSC
 │   │   ├── weekly-status-report/SKILL.md # Tổng hợp báo cáo tuần (Summary Target & Detail)
-│   │   └── uat-golive-pack/SKILL.md # Đóng gói bộ tài liệu UAT & Go-Live Readiness
+│   │   ├── uat-golive-pack/SKILL.md # Đóng gói bộ tài liệu UAT & Go-Live Readiness
+│   │   └── project-closure/SKILL.md # Tổng kết Baseline vs. Actual, bàn giao & Lessons Learned
 │   └── agents/
 │       ├── # Nhóm Auditor / Validator (chỉ đọc)
 │       ├── scope-auditor.md         # Kiểm toán phạm vi & WBS traceability
@@ -48,7 +52,7 @@ ProjectEP2P/
 ├── 03-execution-sprints/            # Kế hoạch & thực thi theo từng Sprint (sprint-01/...)
 ├── 04-monitoring-control/           # Status Reports, Meeting Minutes, Change Requests
 ├── 05-uat-golive/                   # Kế hoạch UAT, Sign-off, Release Gate & Go-Live Runbook
-└── 06-closure/                      # Báo cáo đóng dự án & Lessons Learned
+└── 06-closure/                      # Báo cáo đóng dự án, Bàn giao/Nghiệm thu & Lessons Learned
 ```
 
 ## Nguyên Tắc Cốt Lõi
@@ -63,4 +67,4 @@ ProjectEP2P/
 1. Thả tài liệu SOW / ghi chú khởi tạo vào [`_inbox/`](./_inbox/README.md).
 2. Chạy **`sow-summary`** và **`stakeholder-raci`** để khởi tạo [`01-initiation/sow-summary.md`](./01-initiation/sow-summary.md), [`01-initiation/stakeholder-register.md`](./01-initiation/stakeholder-register.md) (`.xlsx`) và hoàn thiện [`01-initiation/project-charter.md`](./01-initiation/project-charter.md).
 3. Yêu cầu AI chạy chuỗi **`sow-to-wbs`** → **`wbs-dictionary`** → **`estimate-and-schedule`** để khóa Scope Baseline & Master Schedule tại `02-planning/` (kiểm định bằng `wbs-validator`, `wbs-dictionary-validator` & `schedule-validator`).
-4. Sử dụng các skill **`srs-drafting`**, **`sprint-planning`**, **`meeting-minutes`**, **`weekly-status-report`**, **`uat-golive-pack`** theo từng giai đoạn dự án.
+4. Sử dụng các skill **`workshop-prep`**, **`srs-drafting`**, **`risk-tracker`**, **`sprint-planning`**, **`meeting-minutes`**, **`change-request`**, **`weekly-status-report`**, **`uat-golive-pack`** và **`project-closure`** theo từng giai đoạn dự án.

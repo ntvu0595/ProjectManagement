@@ -2,7 +2,9 @@
 name: uat-golive-pack
 description: >-
   Use this skill when preparing UAT plans, UAT sign-off logs, release readiness
-  checklists, or Go-Live runbooks and rollback plans under 05-uat-golive/. Do not use for Sprint backlogs (use sprint-planning) or periodic status reports (use weekly-status-report).
+  checklists, or Go-Live runbooks and rollback plans under 05-uat-golive/. Do not
+  use for Sprint backlogs (use sprint-planning), periodic status reports
+  (use weekly-status-report), or final project closure/handover (use project-closure).
 ---
 
 # Skill: UAT & Go-Live Pack
@@ -32,6 +34,10 @@ Chuẩn bị và kiểm tra bộ tài liệu UAT, Release Gate và Go-Live Readi
 
 4. **Đánh Giá Gate GO / NO-GO:**
    - Tổng hợp bảng Readiness Check; nếu bất kỳ tiêu chí bắt buộc nào còn `[TBD]` hoặc `Fail`, kết luận trạng thái hiện tại là **`NO-GO (Chưa đủ điều kiện Go-Live)`** và liệt kê các hạng mục cần hoàn tất.
+
+5. **Duyệt Artifact, Lưu Tệp & Chuyển Tiếp Đóng Dự Án:**
+   - Hiển thị Artifact bản nháp để PM duyệt trước khi ghi chính thức vào `05-uat-golive/`.
+   - Sau khi hoàn tất Go-Live và Hypercare, chuyển tiếp sang skill `project-closure` để tổng hợp hồ sơ đóng dự án tại `06-closure/`.
 
 ## Tiêu Chuẩn Kiểm Tra Đầu Ra (Checklist)
 - [ ] UAT Scenarios phủ 100% `WBS-ID` trong phạm vi Release.

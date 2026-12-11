@@ -45,7 +45,7 @@ Mọi hạng mục từ khởi tạo đến đóng dự án phải gắn ít nh�
 | `03-execution-sprints/` | Kế hoạch & thực thi theo từng Sprint (`sprint-01/`, `sprint-02/`, ...) | `sprint-backlog.md`, `sprint-review-retro.md` |
 | `04-monitoring-control/` | Theo dõi, báo cáo, biên bản họp và kiểm soát thay đổi (CR) | `status-reports/`, `meeting-minutes/`, `change-requests/` |
 | `05-uat-golive/` | Chuẩn bị UAT, Release Gate, Cutover & Go-Live Checklist | `uat-plan.md`, `uat-signoff-log.md`, `golive-runbook.md` |
-| `06-closure/` | Nghiệm thu cuối, bàn giao vận hành & Lessons Learned | `project-closure-report.md`, `lessons-learned.md` |
+| `06-closure/` | Nghiệm thu cuối, bàn giao vận hành & Lessons Learned | `project-closure-report.md`, `handover-and-signoff.md`, `lessons-learned.md` |
 
 ---
 
@@ -57,7 +57,7 @@ Mọi hạng mục từ khởi tạo đến đóng dự án phải gắn ít nh�
   - `reporting-style.md`: Chuẩn báo cáo 2 phần **Summary Target & Detail**.
   - `release-gates.md`: Tiêu chuẩn DoR, DoD và cổng kiểm soát UAT/Go-Live.
 - **Skills (`.agents/skills/`):**
-  - `sow-summary`, `stakeholder-raci`, `sow-to-wbs`, `wbs-dictionary`, `estimate-and-schedule`, `srs-drafting`, `sprint-planning`, `meeting-minutes`, `weekly-status-report`, `uat-golive-pack`.
+  - `sow-summary`, `stakeholder-raci`, `sow-to-wbs`, `wbs-dictionary`, `estimate-and-schedule`, `workshop-prep`, `srs-drafting`, `risk-tracker`, `sprint-planning`, `meeting-minutes`, `change-request`, `weekly-status-report`, `uat-golive-pack`, `project-closure`.
 - **Agents (`.agents/agents/` — Chỉ đọc / Read-Only):**
   - **Nhóm Auditor / Validator (6 subagents):**
     - `scope-auditor`: Kiểm toán độ lệch phạm vi giữa SOW/WBS Baseline và SRS/Sprint/CR.
@@ -81,7 +81,7 @@ Mọi hạng mục từ khởi tạo đến đóng dự án phải gắn ít nh�
 
 1. **Intake:** Đưa tài liệu thô vào `_inbox/` (`_inbox/README.md`).
 2. **Initiation, Scope & Schedule:** Chốt Charter & chạy `sow-summary`, `stakeholder-raci` (`01-initiation/`) → chạy `sow-to-wbs` (kiểm định `wbs-validator`) → `wbs-dictionary` (kiểm định `wbs-dictionary-validator`) → `estimate-and-schedule` (kiểm định `schedule-validator`) lập phiếu PERT & Master Schedule (`02-planning/`).
-3. **Requirements:** Ghi nhận workshop (`02-planning/workshop-notes/`) → chạy skill `srs-drafting` tạo SRS truy vết WBS (`02-planning/srs/`).
+3. **Requirements:** Chạy `workshop-prep` chuẩn bị buổi khảo sát (`02-planning/workshop-notes/`) → ghi nhận biên bản workshop → chạy skill `srs-drafting` tạo SRS truy vết WBS (`02-planning/srs/`).
 4. **Sprint Execution:** Chạy skill `sprint-planning` để tách Sprint Task động từ gắn `WBS-ID` vào `03-execution-sprints/sprint-XX/`.
-5. **Monitoring & Control:** Dùng `meeting-minutes`, `weekly-status-report` và log Change Request vào `04-monitoring-control/`. Định kỳ gọi `scope-auditor` & `risk-analyst` kiểm tra chéo.
-6. **UAT & Closure:** Dùng `uat-golive-pack` tại `05-uat-golive/` và đóng dự án tại `06-closure/`.
+5. **Monitoring & Control:** Dùng `meeting-minutes`, `risk-tracker` (`02-planning/risk-register.md`), `change-request` (`04-monitoring-control/change-requests/`) và `weekly-status-report` (`04-monitoring-control/status-reports/`). Định kỳ gọi `scope-auditor` & `risk-analyst` kiểm tra chéo.
+6. **UAT & Closure:** Dùng `uat-golive-pack` tại `05-uat-golive/` và chạy `project-closure` đóng dự án tại `06-closure/`.
