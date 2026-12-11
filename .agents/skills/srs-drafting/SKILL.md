@@ -14,6 +14,7 @@ Soạn thảo hoặc cập nhật tài liệu Đặc tả Yêu cầu Hệ thốn
 1. `02-planning/wbs-baseline.md` (nguồn chuẩn `WBS-ID`) và `02-planning/wbs-dictionary.md` (nếu có).
 2. Các biên bản/ghi chú kết quả đã chốt sau họp tại `02-planning/workshop-notes/` (`YYYY-MM-DD-workshop-*.md`) hoặc `_inbox/` *(không lấy câu hỏi mở trong tệp chuẩn bị `WS-XX-*-prep.md` làm yêu cầu đã duyệt)*.
 3. Mẫu chuẩn tại `00-templates/tpl-srs.md`.
+4. `01-initiation/stakeholder-register.md` (tùy chọn — tra cứu thẩm quyền Sign-off SRS theo RACI).
 
 ## Quy Trình Thực Hiện
 
@@ -32,6 +33,7 @@ Soạn thảo hoặc cập nhật tài liệu Đặc tả Yêu cầu Hệ thốn
 4. **Duyệt Artifact & Lưu Tệp:**
    - Hiển thị Artifact bản nháp để PM/BA duyệt trước khi lưu SRS Baseline.
    - Sau khi được duyệt, lưu tại `02-planning/srs/srs-<ten-phan-he>.md` (hoặc `02-planning/srs/README.md` cho chỉ mục tổng).
+   - Gợi ý PM chạy subagent `srs-validator` kiểm định độc lập SRS trước khi ký Sign-off và chuyển sang `sprint-planning`.
 
 ## Tiêu Chuẩn Kiểm Tra Đầu Ra (Checklist)
 - [ ] Mọi yêu cầu trong SRS đều gắn `WBS-ID` hợp lệ hoặc đánh dấu `[PENDING-CR]`.

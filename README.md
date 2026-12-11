@@ -36,6 +36,8 @@ ProjectEP2P/
 │       ├── wbs-validator.md         # Kiểm định WBS Baseline vs SOW gốc
 │       ├── wbs-dictionary-validator.md # Kiểm định WBS Dictionary & XLOOKUP
 │       ├── schedule-validator.md     # Kiểm định PERT Estimation & Master Schedule
+│       ├── srs-validator.md          # Kiểm định SRS vs WBS Dictionary, SOW & CR trước Sprint
+│       ├── release-validator.md      # Kiểm định cổng UAT & Go-Live Readiness trước Gate Go/No-Go
 │       ├── skill-auditor.md         # Kiểm tra đồng bộ & xung đột trong .agents/
 │       ├── # Nhóm 7 Role Subagents (chỉ đọc — PERT tham chiếu & review chuyên môn)
 │       ├── role-ba.md               # Business Analyst (Workshop, SRS, luồng duyệt, phân quyền, UAT)
@@ -67,4 +69,4 @@ ProjectEP2P/
 1. Thả tài liệu SOW / ghi chú khởi tạo vào [`_inbox/`](./_inbox/README.md).
 2. Chạy **`sow-summary`** và **`stakeholder-raci`** để khởi tạo [`01-initiation/sow-summary.md`](./01-initiation/sow-summary.md), [`01-initiation/stakeholder-register.md`](./01-initiation/stakeholder-register.md) (`.xlsx`) và hoàn thiện [`01-initiation/project-charter.md`](./01-initiation/project-charter.md).
 3. Yêu cầu AI chạy chuỗi **`sow-to-wbs`** → **`wbs-dictionary`** → **`estimate-and-schedule`** để khóa Scope Baseline & Master Schedule tại `02-planning/` (kiểm định bằng `wbs-validator`, `wbs-dictionary-validator` & `schedule-validator`).
-4. Sử dụng các skill **`workshop-prep`**, **`srs-drafting`**, **`risk-tracker`**, **`sprint-planning`**, **`meeting-minutes`**, **`change-request`**, **`weekly-status-report`**, **`uat-golive-pack`** và **`project-closure`** theo từng giai đoạn dự án.
+4. Sử dụng các skill **`workshop-prep`**, **`srs-drafting`** (kiểm định bằng `srs-validator`), **`risk-tracker`**, **`sprint-planning`**, **`meeting-minutes`**, **`change-request`**, **`weekly-status-report`**, **`uat-golive-pack`** (kiểm định bằng `release-validator` trước Gate Go/No-Go) và **`project-closure`** theo từng giai đoạn dự án.

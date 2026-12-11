@@ -37,6 +37,7 @@ Chuẩn bị và kiểm tra bộ tài liệu UAT, Release Gate và Go-Live Readi
 
 5. **Duyệt Artifact, Lưu Tệp & Chuyển Tiếp Đóng Dự Án:**
    - Hiển thị Artifact bản nháp để PM duyệt trước khi ghi chính thức vào `05-uat-golive/`.
+   - Gợi ý PM chạy subagent `release-validator` thẩm định độc lập hồ sơ UAT & Go-Live trước cuộc họp Gate Go/No-Go.
    - Sau khi hoàn tất Go-Live và Hypercare, chuyển tiếp sang skill `project-closure` để tổng hợp hồ sơ đóng dự án tại `06-closure/`.
 
 ## Tiêu Chuẩn Kiểm Tra Đầu Ra (Checklist)
